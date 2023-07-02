@@ -25,7 +25,7 @@ Visual representation is key when setting up your arenas. Here's how MiniGameEng
 
 ## Spawn Locations
 
-Spawn locations are rounded to the center of the blocks, ensuring fairness for all players at the start of the game.
+Spawn locations are rounded to the center of the blocks.
 
 ## Display
 
