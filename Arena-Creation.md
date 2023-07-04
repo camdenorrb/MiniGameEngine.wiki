@@ -14,7 +14,7 @@ Creating an arena in MiniGameEngine involves defining the arena's boundaries and
 
 - `/arena setpos1`: Sets the first boundary point of the arena. Used at one corner of your desired area.
 - `/arena setpos2`: Sets the second boundary point of the arena. Used at the opposite corner of your desired area.
-- `/arena setspawn`: Marks a spawn point for players within the arena. An armor stand is generated to visualize this.
+- `/arena setspawn <team-name>`: Marks a spawn point for players within the arena. An armor stand is generated to visualize this.
 - `/arena save <arena-name>`: Saves your configured arena with the name you give.
 
 ## Visual Guide
